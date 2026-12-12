@@ -2,7 +2,7 @@
   "redirects": [
     {
       "source": "/",
-      "destination": "https://search.app/?link=https://fbreels-com.blogspot.com/",
+      "destination": "https://fbreels-com.blogspot.com/",
       "permanent": false
     }
   ]
